@@ -10,3 +10,9 @@
 - 🌱 I specialize in Machine Learning with a particular focus on Multimodal AI, Computer Vision, Game Theory, and Graph Neural Networks.
 
 👉 See more at [meakbiyik.com](https://meakbiyik.com)
+
+## License
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
+[MITNC-1.0](LICENSE) applies only to M. Eren Akbiyik’s original profile content. Third-party assets, contributions by others and separately licensed material retain their existing terms. Earlier MIT grants remain valid.
